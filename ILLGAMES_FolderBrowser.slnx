@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AC_FolderBrowser/AC_FolderBrowser.csproj" />
+    <Project Path="src/AL_FolderBrowser/AL_FolderBrowser.csproj" />
+    <Project Path="src/HC_FolderBrowser/HC_FolderBrowser.csproj" />
+    <Project Path="src/SVS_FolderBrowser/SVS_FolderBrowser.csproj" />
+  </Folder>
+</Solution>
