@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Product>SVS_FolderBrowser</Product>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>SVS_FolderBrowser</AssemblyName>
+    <RootNamespace>ILL_FolderBrowser</RootNamespace>
+    <Description>Subfolder browser for SamabakeScramble</Description>
+    <DefineConstants>SVS</DefineConstants>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BepInEx.KeyboardShortcut.IL2CPP" Version="18.3.0" />
+    <PackageReference Include="BepInEx.PluginInfoProps" Version="2.1.0" />
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.725" IncludeAssets="compile" />
+    <PackageReference Include="IllusionLibs.SamabakeScramble.Assembly-CSharp" Version="2025.10.8" />
+    <PackageReference Include="IllusionLibs.SamabakeScramble.Il2Cppmscorlib" Version="2025.10.8" />
+    <PackageReference Include="IllusionLibs.SamabakeScramble.UnityEngine" Version="2021.3.33.2" />
+    <PackageReference Include="IllusionLibs.SamabakeScramble.UnityEngine.UI" Version="2021.3.33.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Shared_FolderBrowser/**/*.cs" LinkBase="Shared" />
+  </ItemGroup>
+</Project>
